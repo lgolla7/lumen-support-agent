@@ -1,0 +1,12 @@
+[
+  {"customer_id": "C-1001", "email": "priya@example.com", "name": "Priya Shah", "tier": "basic",
+   "contract_status": "active", "contract_end": "2027-03-31", "monthly_charge": 49.0, "refunds_this_year": 0, "pin": "1234"},
+  {"customer_id": "C-1002", "email": "marcus@example.com", "name": "Marcus Lee", "tier": "plus",
+   "contract_status": "active", "contract_end": "2027-08-15", "monthly_charge": 79.0, "refunds_this_year": 60, "pin": "2468"},
+  {"customer_id": "C-1003", "email": "dana@example.com", "name": "Dana Ortiz", "tier": "business",
+   "contract_status": "active", "contract_end": "2028-01-31", "monthly_charge": 249.0, "refunds_this_year": 0, "pin": "1357"},
+  {"customer_id": "C-1004", "email": "sam@example.com", "name": "Sam Okafor", "tier": "plus",
+   "contract_status": "suspended", "contract_end": "2027-05-01", "monthly_charge": 79.0, "refunds_this_year": 0, "pin": "9999"},
+  {"customer_id": "C-1005", "email": "ellen@example.com", "name": "Ellen Park", "tier": "basic",
+   "contract_status": "cancelled", "contract_end": null, "monthly_charge": 49.0, "refunds_this_year": 0, "pin": "0000"}
+]
